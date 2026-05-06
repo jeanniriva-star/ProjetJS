@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Logements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Gestion Logements</h2>
+  <form id="logementForm">
+    <input type="text" id="adresse" placeholder="Adresse" required />
+    <input type="number" id="prix" placeholder="Prix" required min="0" />
+    <button type="submit">Ajouter</button>
+  </form>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Adresse</th><th>Prix</th><th>Actions</th></tr>
+    </thead>
+    <tbody id="logementTableBody"></tbody>
+  </table>
+  <script src="script.js"></script>
+</body>
+</html>

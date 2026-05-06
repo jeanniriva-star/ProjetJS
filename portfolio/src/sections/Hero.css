@@ -1,0 +1,45 @@
+.hero-section {
+  height: 100vh;
+  background-color: #fff; /* fond blanc */
+  color: #000; /* texte noir */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.text-highlight {
+  color: #ffc107; /* jaune pour le nom */
+}
+
+.hero-tagline .typewriter {
+  display: inline-block;
+  overflow: hidden;
+  border-right: 3px solid #ffc107; /* curseur jaune */
+  white-space: nowrap;
+  animation: typing 3s steps(30, end) infinite, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  0% { width: 0; }
+  50% { width: 100%; }
+  100% { width: 0; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.btn-hero {
+  background-color: #ffc107; /* bouton jaune */
+  color: #000; /* texte noir */
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-hero:hover {
+  background-color: #000; /* bouton noir au hover */
+  color: #ffc107; /* texte jaune au hover */
+  transform: scale(1.05);
+}

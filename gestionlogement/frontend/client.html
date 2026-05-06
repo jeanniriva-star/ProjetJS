@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clients</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Gestion Clients</h2>
+  <form id="clientForm">
+    <input type="text" id="nom" placeholder="Nom" required />
+    <input type="email" id="email" placeholder="Email" required />
+    <button type="submit">Ajouter</button>
+  </form>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Nom</th><th>Email</th><th>Actions</th></tr>
+    </thead>
+    <tbody id="clientTableBody"></tbody>
+  </table>
+  <script src="script.js"></script>
+</body>
+</html>

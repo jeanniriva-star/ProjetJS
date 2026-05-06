@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Achats</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Gestion Achats</h2>
+  <form id="achatForm">
+    <input type="number" id="clientId" placeholder="ID Client" required />
+    <input type="number" id="logementId" placeholder="ID Logement" required />
+    <input type="date" id="dateAchat" required />
+    <button type="submit">Ajouter</button>
+  </form>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>ID Client</th><th>ID Logement</th><th>Date Achat</th><th>Actions</th></tr>
+    </thead>
+    <tbody id="achatTableBody"></tbody>
+  </table>
+  <script src="script.js"></script>
+</body>
+</html>

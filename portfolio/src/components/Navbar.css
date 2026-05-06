@@ -1,0 +1,105 @@
+/* Navbar.css */
+.navbar {
+  transition: all 0.4s ease;
+  padding: 1rem 0;
+  background-color: rgba(0, 0, 0, 0.949);
+  backdrop-filter: blur(5px);
+  z-index: 999;
+  
+}
+
+.navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.95) !important;
+  padding: 0.5rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-weight: 700;
+  transition: color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+}
+
+.navbar-brand:hover {
+  color: #ffc107;
+  transform: scale(1.05);
+}
+
+.navbar-nav {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+  text-decoration: none;
+}
+
+.nav-item {
+  margin: 0 0.5rem;
+}
+
+.nav-link {
+  color: #fff;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffc107;
+  transform: scale(1.05);
+}
+
+.nav-link.active {
+  color: #ffc107;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 15%;
+  width: 70%;
+  height: 2px;
+  background-color: #ffc107;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: underline 0.4s forwards;
+}
+
+@keyframes underline {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.navbar-toggler {
+  border: none;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.navbar-toggler:hover {
+  transform: rotate(90deg);
+}
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .navbar-collapse.show {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: rgba(0, 0, 0, 0.95);
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-item {
+    margin: 0.5rem 0;
+  }
+}

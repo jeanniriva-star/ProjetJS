@@ -1,0 +1,25 @@
+{
+  "name": "SPRAY_INFO - Centre de Formation et Conseil",
+  "short_name": "SPRAY_INFO",
+  "description": "Centre de formation et cabinet de conseil spécialisé dans le développement des compétences professionnelles",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "rgb(23, 0, 114)",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "business"
+  ],
+  "lang": "fr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

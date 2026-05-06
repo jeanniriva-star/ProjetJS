@@ -1,0 +1,28 @@
+{
+  "name": "projetjs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.8.2",
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "express": "^5.1.0",
+    "formik": "^2.4.6",
+    "framer-motion": "^12.15.0",
+    "lodash": "^4.17.21",
+    "mysql2": "^3.14.1",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.6.1",
+    "react-scroll": "^1.9.3",
+    "styled-components": "^6.1.18",
+    "yup": "^1.6.1"
+  }
+}
